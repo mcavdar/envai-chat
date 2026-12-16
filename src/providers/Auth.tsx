@@ -58,6 +58,9 @@ function AuthForm() {
               ? "Sohbetlerinizi gizli tutmak için bir hesap oluşturun."
               : "Sohbetlerinize devam etmek için giriş yapın."}
           </p>
+          <p className="text-muted-foreground mt-2 text-sm">
+            Demo hesabı için bilgiler: demo@envai.tr Şifre: demo123
+          </p>
         </div>
         <form
           className="flex flex-col gap-5"
